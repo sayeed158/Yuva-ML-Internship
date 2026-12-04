@@ -1,0 +1,41 @@
+student_id,age,study_hours_per_day,attendance_pct,department,learning_mode,final_score,passed
+1001,18,6.3,85.1,Mathematics,Online,92.1,Yes
+1002,24,3.5,76.2,Commerce,Online,65.8,Yes
+1003,22,7.8,80.4,Computer Science,Offline,83.4,Yes
+1004,21,7.3,89.4,Mathematics,Online,84.4,Yes
+1005,21,6.4,83.6,Commerce,Online,80.3,Yes
+1006,24,4.3,79.9,Commerce,Offline,79.5,Yes
+1007,18,4.3,80.2,Commerce,Online,68.4,Yes
+1008,23,1.3,68.7,Computer Science,Offline,62.5,Yes
+1009,19,2.1,74.9,Computer Science,Offline,51.6,Yes
+1010,18,5.8,74.7,Mathematics,Online,87.0,Yes
+1011,22,6.2,64.7,Computer Science,Offline,82.9,Yes
+1012,25,7.8,73.4,Computer Science,Online,89.1,Yes
+1013,23,3.3,93.4,Computer Science,Offline,71.8,Yes
+1014,24,3.6,65.5,Commerce,Online,62.8,Yes
+1015,23,4.3,57.6,Computer Science,Offline,72.3,Yes
+1016,24,2.3,67.7,Mathematics,Offline,58.2,Yes
+1017,22,1.9,68.2,Commerce,Offline,50.9,Yes
+1018,22,4.3,84.8,Commerce,Online,66.2,Yes
+1019,24,2.6,80.1,Computer Science,Online,66.8,Yes
+1020,21,5.7,90.3,Commerce,Online,94.4,Yes
+1021,22,4.1,84.9,Commerce,Online,75.3,Yes
+1022,20,6.8,73.3,Commerce,Offline,84.3,Yes
+1023,19,5.9,91.6,Computer Science,Online,86.7,Yes
+1024,25,3.2,62.5,Computer Science,Online,73.9,Yes
+1025,24,6.8,56.0,Computer Science,Offline,82.9,Yes
+1026,23,6.6,59.1,Computer Science,Online,78.1,Yes
+1027,21,3.7,87.5,Computer Science,Online,80.5,Yes
+1028,24,3.0,75.8,Computer Science,Offline,69.7,Yes
+1029,22,5.8,62.3,Computer Science,Online,88.5,Yes
+1030,21,2.0,74.9,Commerce,Online,63.3,Yes
+1031,21,2.4,61.9,Computer Science,Offline,52.0,Yes
+1032,19,1.1,86.3,Mathematics,Offline,49.9,No
+1033,18,6.5,75.1,Commerce,Online,95.6,Yes
+1034,22,5.7,72.1,Computer Science,Online,91.4,Yes
+1035,25,5.9,68.6,Commerce,Online,78.3,Yes
+1036,18,6.5,83.4,Computer Science,Offline,83.2,Yes
+1037,24,4.2,71.3,Mathematics,Offline,81.9,Yes
+1038,24,5.0,58.9,Computer Science,Offline,65.2,Yes
+1039,20,2.0,60.3,Commerce,Offline,52.0,Yes
+1040,23,1.8,98.3,Computer Science,Offline,70.1,Yes
