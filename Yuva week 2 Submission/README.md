@@ -20,7 +20,7 @@ The project focuses on supervised machine learning using Scikit-learn. A sample 
 ### Project Structure
 
 ```text
-Week-2/
+Yuva week-2 Submission/
 │
 ├── dataset/
 │   └── student_performance_week2.csv
@@ -36,8 +36,6 @@ Week-2/
 │   └── classification_model_comparison.csv
 │
 ├── README.md
-│
-└── Yuva_Submission_Description.txt
 ```
 
 ### Topics Covered
