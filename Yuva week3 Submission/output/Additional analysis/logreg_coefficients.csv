@@ -1,0 +1,9 @@
+,0
+cat__department_Mathematics,-0.326
+cat__department_Commerce,-0.261
+cat__learning_mode_Online,-0.068
+cat__learning_mode_Offline,0.068
+num__age,0.09
+cat__department_Computer Science,0.588
+num__attendance_pct,0.614
+num__study_hours_per_day,1.449

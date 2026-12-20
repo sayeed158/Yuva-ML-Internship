@@ -1,0 +1,3 @@
+method,silhouette_score,davies_bouldin_score
+K-Means,0.3045747912066021,1.2232167998290062
+Hierarchical (Ward),0.2092115854598678,1.6201739434560594

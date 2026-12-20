@@ -1,0 +1,2 @@
+best_parameters,best_cv_f1,tuned_test_f1,tuned_test_roc_auc
+"{'model__n_neighbors': 9, 'model__weights': 'uniform'}",0.8299646815247839,0.8351648351648352,0.763157894736842

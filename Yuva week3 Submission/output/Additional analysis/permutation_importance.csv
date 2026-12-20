@@ -1,0 +1,6 @@
+,logreg,random_forest
+age,0.0022,-0.0096
+attendance_pct,0.0614,0.0272
+department,0.0209,0.0151
+learning_mode,0.005,0.0178
+study_hours_per_day,0.2247,0.1482

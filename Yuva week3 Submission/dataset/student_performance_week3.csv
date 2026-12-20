@@ -1,0 +1,301 @@
+student_id,age,study_hours_per_day,attendance_pct,department,learning_mode,final_score,passed
+3001,20.0,4.7,99.9,Mathematics,Online,76.7,Yes
+3002,21.0,2.3,51.0,Commerce,Online,67.7,Yes
+3003,18.0,5.6,87.0,Computer Science,Offline,87.6,Yes
+3004,25.0,5.9,69.1,Mathematics,Offline,74.1,Yes
+3005,23.0,0.7,73.1,Mathematics,Offline,60.1,No
+3006,18.0,1.9,58.2,Computer Science,Online,72.4,Yes
+3007,19.0,4.4,69.0,Mathematics,Online,85.4,Yes
+3008,22.0,3.6,93.5,Commerce,Offline,60.7,No
+3009,22.0,4.2,82.7,Commerce,Offline,63.1,No
+3010,25.0,2.7,100.0,Mathematics,Online,80.6,Yes
+3011,20.0,5.8,91.7,Computer Science,Offline,73.1,Yes
+3012,26.0,5.6,80.6,Mathematics,Online,66.8,Yes
+3013,22.0,4.3,100.0,Computer Science,Online,73.1,Yes
+3014,25.0,6.2,80.6,Mathematics,Offline,83.5,Yes
+3015,20.0,5.0,86.4,Commerce,Offline,74.4,Yes
+3016,18.0,2.7,69.6,Computer Science,Offline,57.8,No
+3017,18.0,4.9,75.0,Computer Science,Online,68.5,Yes
+3018,21.0,2.5,63.5,Computer Science,Offline,55.2,No
+3019,26.0,5.8,88.8,Computer Science,Offline,73.9,Yes
+3020,18.0,4.1,56.3,Computer Science,Offline,84.7,Yes
+3021,21.0,,85.7,Computer Science,Online,74.3,Yes
+3022,18.0,3.0,71.1,Computer Science,Offline,71.8,Yes
+3023,26.0,6.4,91.6,Computer Science,Offline,80.4,Yes
+3024,24.0,3.9,85.3,Commerce,Offline,68.5,Yes
+3025,24.0,3.4,100.0,Commerce,Online,65.4,Yes
+3026,24.0,3.6,85.0,Commerce,Offline,47.2,No
+3027,23.0,5.2,50.4,Computer Science,Online,58.8,No
+3028,24.0,4.9,73.0,Mathematics,Online,57.9,No
+3029,18.0,4.9,56.4,Commerce,Offline,50.2,No
+3030,25.0,5.0,66.2,Computer Science,Online,62.9,No
+3031,24.0,8.0,96.7,Computer Science,Offline,100.0,Yes
+3032,24.0,3.5,83.6,Commerce,Online,67.3,Yes
+3033,21.0,3.3,,Computer Science,Offline,74.7,Yes
+3034,25.0,2.7,58.8,Commerce,Offline,62.3,No
+3035,21.0,5.3,74.5,Mathematics,Offline,81.0,Yes
+3036,18.0,6.2,55.8,Computer Science,Online,68.5,Yes
+3037,26.0,4.0,63.9,Computer Science,Online,71.8,Yes
+3038,20.0,2.7,78.7,Mathematics,Online,70.0,Yes
+3039,18.0,2.7,91.3,Commerce,Online,61.4,No
+3040,23.0,5.4,83.1,Computer Science,Offline,82.4,Yes
+3041,20.0,5.5,40.0,Mathematics,Online,72.7,Yes
+3042,25.0,5.2,78.6,Mathematics,Online,70.7,Yes
+3043,21.0,3.0,75.1,Commerce,Online,54.7,No
+3044,18.0,4.6,80.2,Commerce,Online,62.5,No
+3045,26.0,,98.2,Computer Science,Offline,77.7,Yes
+3046,22.0,4.6,43.1,Computer Science,Offline,68.3,Yes
+3047,20.0,5.8,65.1,Commerce,Online,67.4,Yes
+3048,24.0,4.6,82.9,Computer Science,Offline,74.7,Yes
+3049,22.0,5.4,50.3,Commerce,Offline,73.5,Yes
+3050,18.0,4.3,96.1,Mathematics,Online,80.1,Yes
+3051,24.0,4.7,79.5,Computer Science,Online,86.7,Yes
+3052,21.0,5.3,86.7,Commerce,Online,86.8,Yes
+3053,24.0,1.6,65.4,Computer Science,,49.3,No
+3054,26.0,3.6,86.2,Mathematics,Online,83.4,Yes
+3055,23.0,3.4,90.0,Computer Science,,66.3,Yes
+3056,24.0,3.1,77.5,Commerce,Offline,72.8,Yes
+3057,20.0,3.7,77.5,Commerce,Online,67.9,Yes
+3058,20.0,6.9,78.1,Computer Science,Offline,80.2,Yes
+3059,21.0,2.6,61.0,Commerce,Online,44.6,No
+3060,25.0,5.9,71.8,Commerce,Online,74.6,Yes
+3061,22.0,1.2,71.7,Commerce,Offline,42.5,No
+3062,21.0,3.6,79.8,Mathematics,Offline,76.1,Yes
+3063,25.0,4.5,89.0,Mathematics,Offline,86.5,Yes
+3064,25.0,5.3,58.1,Computer Science,Online,65.5,Yes
+3065,26.0,5.5,72.1,Commerce,Online,76.4,Yes
+3066,20.0,5.6,96.2,Computer Science,Online,76.1,Yes
+3067,24.0,3.6,62.8,Mathematics,Online,59.5,No
+3068,23.0,3.4,61.7,Commerce,Offline,68.6,Yes
+3069,22.0,5.7,77.0,Computer Science,Online,77.9,Yes
+3070,21.0,3.9,86.7,Computer Science,Online,85.9,Yes
+3071,19.0,1.9,74.2,Mathematics,Offline,55.8,No
+3072,20.0,2.2,93.9,Computer Science,Online,74.2,Yes
+3073,22.0,2.5,86.9,,Online,65.1,Yes
+3074,25.0,5.1,86.6,Computer Science,Online,83.8,Yes
+3075,,4.5,82.3,Mathematics,Online,69.1,Yes
+3076,19.0,5.4,100.0,Computer Science,Offline,81.6,Yes
+3077,24.0,3.4,70.9,Computer Science,Offline,65.8,Yes
+3078,18.0,4.5,43.9,Mathematics,Offline,57.7,No
+3079,24.0,5.3,98.1,Mathematics,Online,85.3,Yes
+3080,21.0,3.6,67.1,Computer Science,Offline,72.0,Yes
+3081,22.0,5.0,75.6,Commerce,Offline,77.5,Yes
+3082,,3.0,93.6,Commerce,Online,80.1,Yes
+3083,21.0,3.5,50.0,,Offline,73.2,Yes
+3084,25.0,3.5,55.2,Computer Science,Online,60.6,No
+3085,22.0,2.0,50.0,Commerce,Offline,57.0,No
+3086,26.0,5.1,62.1,Commerce,Offline,65.0,Yes
+3087,23.0,3.4,80.6,Commerce,Online,66.7,Yes
+3088,20.0,4.2,81.9,Mathematics,Online,66.8,Yes
+3089,24.0,5.1,78.1,Commerce,Online,86.4,Yes
+3090,21.0,5.0,52.8,Computer Science,Offline,72.5,Yes
+3091,22.0,5.4,40.0,Mathematics,Online,65.8,Yes
+3092,19.0,4.0,74.8,Mathematics,Offline,78.7,Yes
+3093,,3.4,66.9,Mathematics,Online,47.5,No
+3094,23.0,4.1,80.9,Computer Science,Online,55.5,No
+3095,19.0,1.2,84.5,Computer Science,Offline,66.1,Yes
+3096,26.0,1.6,76.1,Commerce,Offline,58.2,No
+3097,25.0,1.8,85.4,Computer Science,Offline,64.8,No
+3098,24.0,2.4,77.4,Mathematics,Online,52.0,No
+3099,24.0,4.9,82.0,Computer Science,Online,75.5,Yes
+3100,23.0,2.6,63.4,Commerce,Online,75.3,Yes
+3101,18.0,3.5,71.3,Mathematics,Offline,72.8,Yes
+3102,21.0,6.5,77.0,Computer Science,Offline,83.1,Yes
+3103,22.0,3.6,86.3,Computer Science,Online,67.1,Yes
+3104,26.0,5.5,68.1,Commerce,Offline,70.1,Yes
+3105,19.0,2.5,81.8,Commerce,Online,46.1,No
+3106,22.0,3.8,70.0,Computer Science,Offline,70.3,Yes
+3107,21.0,2.5,72.2,Commerce,Offline,67.6,Yes
+3108,19.0,3.6,86.4,Mathematics,Offline,57.2,No
+3109,18.0,5.7,44.1,Commerce,Online,63.5,No
+3110,21.0,1.1,54.6,Computer Science,Offline,43.5,No
+3111,18.0,5.0,51.8,Computer Science,Online,61.6,No
+3112,18.0,4.6,40.0,Computer Science,Offline,65.6,Yes
+3113,21.0,3.1,63.8,Computer Science,Online,47.1,No
+3114,19.0,1.6,85.2,Computer Science,Offline,66.7,Yes
+3115,22.0,4.3,69.7,Commerce,Online,74.4,Yes
+3116,,3.2,77.0,Computer Science,Online,65.2,Yes
+3117,20.0,4.6,90.3,Mathematics,Offline,55.4,No
+3118,22.0,4.2,93.9,Computer Science,Offline,67.3,Yes
+3119,26.0,7.1,73.0,Computer Science,Online,93.1,Yes
+3120,23.0,3.8,94.3,Mathematics,Offline,50.1,No
+3121,25.0,2.4,75.4,Mathematics,Online,59.2,No
+3122,21.0,4.5,61.4,Computer Science,Online,60.0,No
+3123,22.0,4.6,65.1,Computer Science,Online,77.0,Yes
+3124,21.0,6.6,51.8,Computer Science,Online,71.2,Yes
+3125,25.0,5.7,60.7,Commerce,Online,75.7,Yes
+3126,26.0,4.8,68.6,Commerce,Online,74.9,Yes
+3127,26.0,6.8,86.1,Computer Science,Online,99.7,Yes
+3128,24.0,2.1,99.8,Computer Science,Online,65.4,Yes
+3129,22.0,3.0,53.3,Commerce,Online,62.1,No
+3130,22.0,2.5,79.9,Mathematics,Offline,51.8,No
+3131,26.0,3.5,58.4,Commerce,Offline,71.8,Yes
+3132,20.0,1.7,81.1,Commerce,Online,53.3,No
+3133,21.0,5.3,72.0,Computer Science,Online,70.9,Yes
+3134,26.0,3.8,46.5,Computer Science,Offline,62.8,No
+3135,21.0,1.6,87.9,Computer Science,Offline,49.7,No
+3136,20.0,2.4,64.9,Mathematics,Offline,61.6,No
+3137,23.0,4.8,66.0,Mathematics,Offline,78.2,Yes
+3138,20.0,5.7,58.0,Mathematics,Offline,75.2,Yes
+3139,26.0,7.8,64.2,Mathematics,Offline,70.7,Yes
+3140,26.0,8.0,80.4,Mathematics,Online,86.9,Yes
+3141,20.0,4.9,71.2,Mathematics,Online,78.4,Yes
+3142,22.0,2.4,78.9,Computer Science,Online,49.0,No
+3143,26.0,0.5,79.4,Computer Science,Online,47.1,No
+3144,24.0,4.7,93.8,Computer Science,Offline,84.3,Yes
+3145,19.0,2.7,68.9,Commerce,Offline,63.4,No
+3146,23.0,3.5,51.8,Computer Science,Offline,65.9,Yes
+3147,23.0,3.1,90.0,Mathematics,Online,83.3,Yes
+3148,23.0,3.9,69.0,Commerce,Online,70.3,Yes
+3149,18.0,6.1,90.7,Commerce,Online,86.1,Yes
+3150,20.0,4.5,79.8,Computer Science,Offline,95.0,Yes
+3151,25.0,3.9,72.0,Computer Science,Online,67.4,Yes
+3152,20.0,2.3,79.2,Computer Science,Online,57.3,No
+3153,20.0,1.2,100.0,Mathematics,Offline,65.6,Yes
+3154,20.0,3.3,100.0,Commerce,Offline,74.1,Yes
+3155,19.0,4.1,75.0,Commerce,Offline,64.3,No
+3156,19.0,7.4,76.4,Computer Science,Online,77.0,Yes
+3157,21.0,4.4,90.1,Computer Science,Online,93.8,Yes
+3158,25.0,6.0,61.3,Computer Science,Online,78.4,Yes
+3159,18.0,3.3,79.0,Mathematics,Online,61.0,No
+3160,20.0,2.1,73.6,Mathematics,Offline,67.6,Yes
+3161,18.0,2.5,78.7,Computer Science,Online,63.3,No
+3162,23.0,2.9,61.5,Mathematics,Online,59.2,No
+3163,20.0,,50.2,Computer Science,Offline,86.7,Yes
+3164,25.0,2.7,42.9,Mathematics,Online,46.1,No
+3165,23.0,5.7,57.2,Computer Science,Online,76.5,Yes
+3166,25.0,2.6,67.1,Computer Science,Online,77.4,Yes
+3167,23.0,5.9,69.6,Mathematics,Online,79.9,Yes
+3168,21.0,4.9,100.0,Computer Science,Online,76.5,Yes
+3169,25.0,3.9,90.6,Computer Science,Offline,69.1,Yes
+3170,22.0,4.1,59.6,Commerce,Offline,62.0,No
+3171,26.0,3.0,79.2,Computer Science,Online,64.7,No
+3172,26.0,5.0,67.9,Commerce,Online,67.9,Yes
+3173,23.0,3.4,,Mathematics,Online,72.5,Yes
+3174,24.0,2.0,76.8,Mathematics,Offline,46.8,No
+3175,20.0,1.9,83.3,Computer Science,Offline,69.6,Yes
+3176,25.0,4.5,68.9,Commerce,Offline,66.0,Yes
+3177,24.0,7.0,90.0,Computer Science,Online,89.8,Yes
+3178,26.0,4.5,56.9,Computer Science,Online,59.2,No
+3179,20.0,4.0,74.1,Computer Science,Online,80.5,Yes
+3180,25.0,4.7,100.0,Mathematics,Online,87.7,Yes
+3181,22.0,6.6,77.3,Mathematics,Online,88.5,Yes
+3182,19.0,4.6,95.5,Mathematics,Offline,64.1,No
+3183,19.0,3.5,75.4,Commerce,Online,72.4,Yes
+3184,23.0,6.2,82.7,Commerce,Offline,82.7,Yes
+3185,20.0,5.0,73.1,Commerce,Offline,59.1,No
+3186,18.0,7.0,71.4,Commerce,Offline,80.2,Yes
+3187,21.0,4.5,62.3,Commerce,Online,70.6,Yes
+3188,23.0,2.0,80.5,Computer Science,Offline,66.9,Yes
+3189,20.0,1.7,61.2,Computer Science,Online,58.5,No
+3190,26.0,7.2,84.0,Mathematics,Online,87.4,Yes
+3191,25.0,7.3,90.3,Commerce,Online,97.8,Yes
+3192,22.0,3.9,79.5,Mathematics,Online,79.4,Yes
+3193,26.0,3.5,69.7,Computer Science,Offline,43.8,No
+3194,21.0,6.8,80.8,Commerce,Offline,79.3,Yes
+3195,19.0,2.2,69.4,Computer Science,Offline,59.7,No
+3196,18.0,2.6,88.0,Computer Science,Online,52.7,No
+3197,26.0,5.4,46.5,Computer Science,Online,70.6,Yes
+3198,26.0,3.5,69.0,Computer Science,Offline,76.5,Yes
+3199,24.0,4.2,44.1,Mathematics,Online,54.5,No
+3200,18.0,3.9,51.6,Computer Science,Offline,67.2,Yes
+3201,20.0,4.8,94.5,Commerce,Offline,68.6,Yes
+3202,18.0,6.7,87.4,Commerce,Offline,77.5,Yes
+3203,18.0,4.4,63.2,Computer Science,Offline,80.9,Yes
+3204,20.0,5.4,51.5,Commerce,Online,64.6,No
+3205,23.0,0.5,40.0,Computer Science,Online,50.7,No
+3206,18.0,4.1,65.8,Mathematics,Online,52.6,No
+3207,26.0,2.7,100.0,Mathematics,Online,83.7,Yes
+3208,22.0,2.0,80.5,Commerce,Online,65.4,Yes
+3209,20.0,2.6,65.6,Commerce,Offline,58.5,No
+3210,22.0,3.6,81.0,Computer Science,Online,74.3,Yes
+3211,25.0,,50.6,Mathematics,Offline,60.6,No
+3212,20.0,1.8,69.5,Computer Science,Offline,68.7,Yes
+3213,18.0,4.3,75.5,Computer Science,Offline,68.7,Yes
+3214,18.0,3.3,72.7,Computer Science,Online,65.0,Yes
+3215,25.0,3.6,85.9,Mathematics,Offline,65.8,Yes
+3216,19.0,6.0,79.2,Commerce,Online,73.2,Yes
+3217,23.0,5.2,84.0,Mathematics,Online,81.8,Yes
+3218,21.0,6.6,63.7,Mathematics,Online,80.1,Yes
+3219,24.0,3.9,87.5,Computer Science,Online,77.7,Yes
+3220,18.0,2.9,98.4,Mathematics,Online,69.6,Yes
+3221,26.0,3.8,59.4,Commerce,Online,67.9,Yes
+3222,24.0,4.6,60.7,Commerce,Offline,64.4,No
+3223,22.0,4.5,,Computer Science,Online,94.4,Yes
+3224,19.0,2.2,71.1,Mathematics,Online,48.0,No
+3225,26.0,4.4,95.1,Computer Science,Offline,86.2,Yes
+3226,20.0,4.6,67.4,Computer Science,Offline,82.1,Yes
+3227,22.0,8.0,95.8,Commerce,Offline,83.5,Yes
+3228,21.0,7.6,76.0,Computer Science,Online,100.0,Yes
+3229,20.0,2.7,77.9,Computer Science,Offline,72.8,Yes
+3230,21.0,3.7,97.5,Commerce,Offline,79.4,Yes
+3231,19.0,1.6,68.6,Computer Science,Online,58.2,No
+3232,18.0,3.1,59.9,Mathematics,Online,60.2,No
+3233,20.0,4.8,67.3,Computer Science,Offline,70.1,Yes
+3234,19.0,6.4,80.8,Commerce,Online,82.9,Yes
+3235,21.0,2.9,50.5,Commerce,Online,69.0,Yes
+3236,25.0,3.0,83.6,Commerce,Offline,67.1,Yes
+3237,19.0,0.5,65.9,Commerce,Offline,43.4,No
+3238,18.0,3.9,91.2,Commerce,Offline,77.9,Yes
+3239,18.0,2.3,40.0,Mathematics,Offline,61.2,No
+3240,22.0,3.2,62.2,Computer Science,Offline,69.2,Yes
+3241,20.0,2.6,48.7,Computer Science,Online,64.2,No
+3242,22.0,4.0,61.6,Commerce,Online,63.1,No
+3243,18.0,1.0,77.7,Mathematics,Offline,49.2,No
+3244,20.0,1.6,71.3,Computer Science,Online,51.6,No
+3245,21.0,8.0,,,Online,71.6,Yes
+3246,21.0,1.9,71.6,Mathematics,Offline,60.9,No
+3247,22.0,,77.1,Commerce,Offline,60.1,No
+3248,25.0,7.5,58.9,Mathematics,Online,77.5,Yes
+3249,22.0,8.0,84.6,Commerce,Online,64.2,No
+3250,25.0,2.1,83.9,Commerce,Offline,51.7,No
+3251,22.0,3.5,79.8,Computer Science,Online,78.1,Yes
+3252,20.0,4.8,82.3,Mathematics,Offline,69.0,Yes
+3253,20.0,7.3,78.4,Computer Science,Offline,88.3,Yes
+3254,20.0,2.4,100.0,Commerce,Offline,55.5,No
+3255,23.0,3.8,72.7,Computer Science,Online,80.0,Yes
+3256,20.0,5.6,69.4,Commerce,Offline,72.8,Yes
+3257,26.0,5.0,62.7,Commerce,Online,72.0,Yes
+3258,22.0,3.5,58.5,Commerce,Offline,81.0,Yes
+3259,25.0,4.0,55.3,Mathematics,Online,76.7,Yes
+3260,24.0,1.7,60.7,Computer Science,Online,54.5,No
+3261,21.0,3.8,72.9,Commerce,Offline,61.9,No
+3262,20.0,3.7,79.0,Computer Science,Online,67.1,Yes
+3263,24.0,4.6,74.8,Computer Science,Offline,76.8,Yes
+3264,20.0,3.2,62.5,Commerce,Offline,61.0,No
+3265,20.0,5.0,87.5,Computer Science,Online,74.3,Yes
+3266,26.0,6.0,85.1,Computer Science,Online,93.0,Yes
+3267,22.0,4.5,71.6,Commerce,Offline,68.6,Yes
+3268,18.0,4.8,64.2,Commerce,Online,87.8,Yes
+3269,22.0,4.3,82.2,Commerce,Online,71.7,Yes
+3270,22.0,4.2,76.8,Computer Science,Online,85.7,Yes
+3271,25.0,2.9,52.3,Computer Science,Online,63.1,No
+3272,24.0,4.8,73.0,Computer Science,Offline,80.7,Yes
+3273,19.0,4.0,77.9,Mathematics,Online,64.1,No
+3274,19.0,8.0,60.5,Mathematics,Offline,76.5,Yes
+3275,23.0,7.0,76.8,Computer Science,Online,87.5,Yes
+3276,18.0,4.9,52.2,Commerce,Offline,74.9,Yes
+3277,20.0,2.8,94.0,Computer Science,Online,69.4,Yes
+3278,19.0,2.2,92.7,Computer Science,Online,55.8,No
+3279,18.0,6.3,70.2,Computer Science,Offline,68.5,Yes
+3280,26.0,4.7,79.5,Computer Science,Online,62.6,No
+3281,18.0,5.1,40.0,Commerce,Online,50.9,No
+3282,18.0,1.1,56.7,Mathematics,Offline,53.0,No
+3283,26.0,5.9,69.6,Computer Science,Online,86.1,Yes
+3284,19.0,5.0,57.9,Commerce,Online,68.7,Yes
+3285,25.0,2.2,84.7,Commerce,Online,44.2,No
+3286,18.0,3.4,100.0,Mathematics,Offline,70.2,Yes
+3287,19.0,4.7,56.4,Commerce,Offline,65.7,Yes
+3288,18.0,4.3,61.4,Computer Science,Offline,85.2,Yes
+3289,24.0,3.7,77.5,Commerce,Offline,55.6,No
+3290,23.0,4.0,98.2,Computer Science,Online,72.1,Yes
+3291,22.0,3.7,55.7,Mathematics,Online,77.4,Yes
+3292,20.0,4.5,77.7,Computer Science,Online,76.4,Yes
+3293,18.0,6.8,100.0,Commerce,Online,90.6,Yes
+3294,23.0,0.5,49.2,Computer Science,Online,49.9,No
+3295,20.0,3.8,54.8,Computer Science,Offline,67.3,Yes
+3296,23.0,4.5,67.6,Mathematics,Offline,76.0,Yes
+3297,24.0,4.7,66.2,Commerce,Offline,62.9,No
+3298,25.0,3.5,86.2,Commerce,Offline,75.5,Yes
+3299,22.0,1.0,77.6,Mathematics,Offline,45.7,No
+3300,18.0,4.8,47.4,Mathematics,Online,69.1,Yes

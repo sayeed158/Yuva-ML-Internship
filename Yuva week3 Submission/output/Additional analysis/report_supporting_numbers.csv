@@ -1,0 +1,65 @@
+group,item,value
+data,rows,300.0
+data,missing_cells_total,18.0
+data,rows_with_any_missing,17.0
+data,students_passed_Yes,203.0
+data,students_passed_No,97.0
+data,age_mean,21.8142
+data,age_median,22.0
+data,age_skewness,0.1137
+data,study_hours_per_day_mean,4.1037
+data,study_hours_per_day_median,4.0
+data,study_hours_per_day_skewness,0.1894
+data,attendance_pct_mean,73.6926
+data,attendance_pct_median,75.0
+data,attendance_pct_skewness,-0.207
+data,min_final_score_of_Yes,65.0
+data,max_final_score_of_No,64.8
+data,corr_final_score_vs_age,0.1038
+data,corr_final_score_vs_study_hours_per_day,0.6251
+data,corr_final_score_vs_attendance_pct,0.2758
+data,corr_study_hours_vs_attendance,0.0419
+data,pass_rate_Commerce,0.6237
+data,students_Commerce,93.0
+data,pass_rate_Computer Science,0.7422
+data,students_Computer Science,128.0
+data,pass_rate_Mathematics,0.6184
+data,students_Mathematics,76.0
+data,pass_rate_Offline,0.6642
+data,pass_rate_Online,0.6894
+clustering,kmeans_inertia_k1,900.0
+clustering,kmeans_inertia_k2,575.2304
+clustering,kmeans_inertia_k3,428.2182
+clustering,kmeans_inertia_k4,340.5985
+clustering,kmeans_inertia_k5,297.9929
+clustering,kmeans_inertia_k6,262.9582
+clustering,kmeans_inertia_k7,238.6656
+clustering,kmeans_inertia_k8,219.7755
+clustering,adjusted_rand_index_kmeans_vs_ward_k2,0.1519
+classification,test_students,60.0
+classification,baseline_always_Yes_test_accuracy,0.6833
+classification,baseline_always_Yes_test_f1,0.8119
+classification,test_roc_auc_Logistic Regression,0.7933
+classification,test_roc_auc_KNN (k=5),0.7125
+classification,test_roc_auc_KNN tuned (k=9),0.7632
+classification,test_roc_auc_Random Forest,0.7298
+classification,logreg_threshold_0.4_TN_No_found,8.0
+classification,logreg_threshold_0.4_FP_No_missed,11.0
+classification,logreg_threshold_0.4_TP_Yes_found,35.0
+classification,logreg_threshold_0.4_FN_Yes_missed,6.0
+classification,logreg_threshold_0.4_f1,0.8046
+classification,logreg_threshold_0.5_TN_No_found,10.0
+classification,logreg_threshold_0.5_FP_No_missed,9.0
+classification,logreg_threshold_0.5_TP_Yes_found,34.0
+classification,logreg_threshold_0.5_FN_Yes_missed,7.0
+classification,logreg_threshold_0.5_f1,0.8095
+classification,logreg_threshold_0.6_TN_No_found,13.0
+classification,logreg_threshold_0.6_FP_No_missed,6.0
+classification,logreg_threshold_0.6_TP_Yes_found,30.0
+classification,logreg_threshold_0.6_FN_Yes_missed,11.0
+classification,logreg_threshold_0.6_f1,0.7792
+classification,logreg_threshold_0.7_TN_No_found,16.0
+classification,logreg_threshold_0.7_FP_No_missed,3.0
+classification,logreg_threshold_0.7_TP_Yes_found,26.0
+classification,logreg_threshold_0.7_FN_Yes_missed,15.0
+classification,logreg_threshold_0.7_f1,0.7429
