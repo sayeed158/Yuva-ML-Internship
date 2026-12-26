@@ -1,0 +1,31 @@
+{
+  "rows": 300,
+  "train_rows": 240,
+  "test_rows": 60,
+  "regression": {
+    "selected_model": "Linear Regression",
+    "test_mae": 8.302617692259792,
+    "test_rmse": 9.878176109994289,
+    "test_r2": 0.3634789087493694
+  },
+  "classification": {
+    "selected_model": "Logistic Regression",
+    "test_accuracy": 0.7333333333333333,
+    "test_balanced_accuracy": 0.6777920410783055,
+    "test_precision": 0.7906976744186046,
+    "test_recall": 0.8292682926829268,
+    "test_f1": 0.8095238095238095,
+    "test_roc_auc": 0.7933247753530167,
+    "majority_class_accuracy": 0.6833333333333333,
+    "confusion_matrix": [
+      [
+        10,
+        9
+      ],
+      [
+        7,
+        34
+      ]
+    ]
+  }
+}

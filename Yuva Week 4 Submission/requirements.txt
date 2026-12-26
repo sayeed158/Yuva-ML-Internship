@@ -1,0 +1,10 @@
+# Versions below are the ones the saved models were trained and tested with (Python 3.12).
+# Saved scikit-learn models should be loaded with the same scikit-learn version.
+scikit-learn==1.9.1
+joblib==1.6.0
+numpy==2.5.4
+pandas==3.0.6
+flask>=3.0
+gunicorn>=21.2
+matplotlib>=3.7
+pytest>=7.4

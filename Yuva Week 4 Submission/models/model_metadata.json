@@ -1,0 +1,36 @@
+{
+  "features": [
+    "age",
+    "study_hours_per_day",
+    "attendance_pct",
+    "department",
+    "learning_mode"
+  ],
+  "numeric_ranges": {
+    "age": [
+      18.0,
+      26.0
+    ],
+    "study_hours_per_day": [
+      0.5,
+      8.0
+    ],
+    "attendance_pct": [
+      40.0,
+      100.0
+    ]
+  },
+  "departments": [
+    "Commerce",
+    "Computer Science",
+    "Mathematics"
+  ],
+  "learning_modes": [
+    "Offline",
+    "Online"
+  ],
+  "pass_mark": 65,
+  "regressor": "Linear Regression",
+  "classifier": "Logistic Regression",
+  "sklearn_version": "1.9.1"
+}

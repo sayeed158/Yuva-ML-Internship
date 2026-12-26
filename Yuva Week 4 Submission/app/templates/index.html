@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student Performance Predictor</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f3f5f9;
+        margin: 0;
+        color: #1d2433;
+      }
+      .wrap {
+        max-width: 560px;
+        margin: 32px auto;
+        padding: 0 16px;
+      }
+      .card {
+        background: #fff;
+        border-radius: 10px;
+        padding: 24px;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+      }
+      h1 {
+        font-size: 22px;
+        margin: 0 0 4px;
+      }
+      p.sub {
+        margin: 0 0 18px;
+        color: #5a6477;
+        font-size: 14px;
+      }
+      label {
+        display: block;
+        margin: 12px 0 4px;
+        font-size: 14px;
+        font-weight: bold;
+      }
+      input,
+      select {
+        width: 100%;
+        padding: 9px;
+        border: 1px solid #b9c0cf;
+        border-radius: 6px;
+        font-size: 15px;
+        box-sizing: border-box;
+      }
+      button {
+        margin-top: 18px;
+        width: 100%;
+        padding: 11px;
+        border: 0;
+        border-radius: 6px;
+        background: #2f5fd0;
+        color: #fff;
+        font-size: 16px;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #244bab;
+      }
+      #result {
+        margin-top: 18px;
+        padding: 14px;
+        border-radius: 6px;
+        background: #eef3ff;
+        display: none;
+        font-size: 15px;
+        line-height: 1.5;
+      }
+      #result.err {
+        background: #fdecec;
+        color: #8a1f1f;
+      }
+      .small {
+        font-size: 12px;
+        color: #6b7488;
+        margin-top: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <h1>Student Performance Predictor</h1>
+        <p class="sub">
+          Enter a student's details to estimate the final score and the chance
+          of passing.
+        </p>
+        <label for="age">Age</label>
+        <input id="age" type="number" min="15" max="60" value="21" />
+        <label for="study">Study hours per day</label>
+        <input id="study" type="number" step="0.1" min="0" max="16" value="4" />
+        <label for="att">Attendance (%)</label>
+        <input id="att" type="number" step="0.1" min="0" max="100" value="75" />
+        <label for="dept">Department</label>
+        <select id="dept">
+          {% for d in meta.departments %}
+          <option>{{ d }}</option>
+          {% endfor %}
+        </select>
+        <label for="mode">Learning mode</label>
+        <select id="mode">
+          {% for m in meta.learning_modes %}
+          <option>{{ m }}</option>
+          {% endfor %}
+        </select>
+        <button id="go">Predict</button>
+        <div id="result"></div>
+        <p class="small">
+          Trained on a small synthetic dataset for learning purposes. Not for
+          real decisions about students.
+        </p>
+      </div>
+    </div>
+    <script>
+      document.getElementById("go").addEventListener("click", async () => {
+        const box = document.getElementById("result");
+        const body = {
+          age: document.getElementById("age").value,
+          study_hours_per_day: document.getElementById("study").value,
+          attendance_pct: document.getElementById("att").value,
+          department: document.getElementById("dept").value,
+          learning_mode: document.getElementById("mode").value,
+        };
+        try {
+          const r = await fetch("/predict", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(body),
+          });
+          const d = await r.json();
+          box.style.display = "block";
+          if (!r.ok) {
+            box.className = "err";
+            box.textContent = d.details
+              ? d.details.join(" ")
+              : "Something went wrong.";
+            return;
+          }
+          box.className = "";
+          box.innerHTML =
+            "<b>Predicted final score:</b> " +
+            d.predicted_final_score +
+            " / 100<br>" +
+            "<b>Chance of passing (score of " +
+            d.pass_mark +
+            " or more):</b> " +
+            Math.round(d.pass_probability * 100) +
+            "%<br>" +
+            "<b>Prediction:</b> " +
+            d.predicted_result +
+            (d.warnings.length
+              ? "<br><i>" + d.warnings.join(" ") + "</i>"
+              : "");
+        } catch (e) {
+          box.style.display = "block";
+          box.className = "err";
+          box.textContent = "Could not reach the server.";
+        }
+      });
+    </script>
+  </body>
+</html>
